@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">Professional photograph placeholder</title>
+  <desc id="desc">Replace this file with a real photograph of Ng'andu Katongo.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="800" height="1000"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#dce1ea" stroke-width="1"/></pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="1000" fill="#eef1f6"/>
+    <rect width="800" height="1000" fill="url(#grid)" opacity=".65"/>
+    <circle cx="560" cy="230" r="210" fill="#e2e8f6"/>
+    <circle cx="560" cy="230" r="145" fill="none" stroke="#c8d3ee" stroke-width="2"/>
+    <path d="M0 750 260 500l260 250 280-220v470H0Z" fill="#e6ebf4"/>
+    <path d="M40 960 340 590l220 190 200-160" fill="none" stroke="#c6d0e4" stroke-width="2"/>
+    <g transform="translate(0 40)">
+      <ellipse cx="400" cy="900" rx="235" ry="235" fill="#d7deeb"/>
+      <path d="M155 940c8-150 105-235 245-235s237 85 245 235Z" fill="#1c2740"/>
+      <path d="M310 690h180l-28-80H338Z" fill="#b9a28f"/>
+      <ellipse cx="400" cy="520" rx="120" ry="148" fill="#cbb19b"/>
+      <path d="M280 520c0-100 48-170 120-170s120 70 120 170c0-28-22-52-52-64-38-16-92-14-128 14-24 18-38 40-60 50Z" fill="#202631"/>
+      <path d="M360 500c12-8 26-8 38 0m44 0c12-8 26-8 38 0" fill="none" stroke="#6c5a4d" stroke-width="5" stroke-linecap="round"/>
+      <path d="M400 512v34l-10 6" fill="none" stroke="#a88a75" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M370 590c20 14 40 14 60 0" fill="none" stroke="#926f5d" stroke-width="5" stroke-linecap="round"/>
+      <path d="M310 755c58 46 122 46 180 0" fill="none" stroke="#4169E1" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#6b7484" letter-spacing="3">
+      <text x="44" y="62" font-size="18" font-weight="700">REPLACE WITH YOUR PHOTO</text>
+      <text x="44" y="958" font-size="16">NG'ANDU KATONGO · PORTFOLIO</text>
+    </g>
+    <rect x="18" y="18" width="764" height="964" fill="none" stroke="#ffffff" stroke-width="4" opacity=".65"/>
+  </g>
+</svg>
